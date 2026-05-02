@@ -1,0 +1,31 @@
+tenure,monthly,total,contract,churn,probability
+16,56,1430,Month-to-month,0,0.0
+4,136,4585,Month-to-month,1,0.85
+4,136,4585,Month-to-month,1,0.85
+33,94,4875,One year,0,0.0
+7,150,8944,One year,1,0.85
+72,150,10000,Month-to-month,0,0.0
+72,150,10000,Month-to-month,0,0.0
+72,150,3672,Month-to-month,0,0.0
+72,133,3672,Month-to-month,0,0.0
+72,20,3672,Month-to-month,0,0.0
+72,20,10000,Month-to-month,0,0.0
+0,150,10000,Month-to-month,1,0.83
+10,135,9068,Month-to-month,1,0.85
+8,142,2966,Month-to-month,1,0.85
+12,134,9359,Month-to-month,0,0.12
+12,134,2094,Month-to-month,0,0.13
+71,134,2094,Month-to-month,0,0.01
+71,134,10000,Month-to-month,0,0.0
+71,35,10000,Month-to-month,0,0.0
+71,149,0,Month-to-month,0,0.29
+17,149,0,Month-to-month,0,0.3
+0,149,0,Month-to-month,1,0.95
+0,149,10000,Month-to-month,1,0.83
+0,136,7947,Month-to-month,1,0.83
+12,145,9276,Month-to-month,0,0.12
+12,145,1139,Month-to-month,0,0.29
+12,145,1139,Month-to-month,0,0.29
+12,145,10000,Month-to-month,0,0.12
+12,150,10000,Month-to-month,0,0.12
+3,150,10000,Month-to-month,1,0.85
